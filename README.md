@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/project-cover.svg" alt="Supervised Classification project cover" width="100%">
+</div>
+
 # Supervised Classification
 
 **Data science coursework | Model comparison with Python and scikit-learn**
